@@ -1,0 +1,12 @@
+dist/
+site.tar.gz
+
+node_modules/
+build/
+
+.env
+.env.*
+!.env.example
+*.log
+*.tar.gz
+.dev.vars
